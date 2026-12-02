@@ -20,7 +20,7 @@ export default function Navbar({ theme, onToggleTheme, onScrollTo }) {
               LIVE AT MNNIT
             </span>
             <span className="theme-text-secondary font-medium">
-              Upcoming tracks: <strong className="theme-text-primary">Peer Mentoring Classes (SciML &amp; Python)</strong> &amp;{' '}
+              Upcoming event:{' '}
               <strong className="theme-accent">Mech-AI Hackathon 2026 (03 Dec 2026 • 6-Hr Sprint)</strong>!
             </span>
           </div>
@@ -51,9 +51,6 @@ export default function Navbar({ theme, onToggleTheme, onScrollTo }) {
               <div className="flex items-center gap-2">
                 <span className="font-display font-bold text-lg sm:text-xl tracking-tight theme-text-primary">
                   AIML STUDENT CLUB
-                </span>
-                <span className="text-[10px] font-mono uppercase px-2 py-0.5 rounded-md glass-pill theme-accent font-semibold">
-                  MED • MNNIT
                 </span>
               </div>
               <p className="text-xs theme-text-muted hidden sm:block">Mechanical Engineering • MNNIT Allahabad</p>
